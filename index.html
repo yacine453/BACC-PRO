@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081225">
+  <meta name="description" content="BACC PRO منصة تعليمية جزائرية للدروس والملخصات والاختبارات والتحضير للبكالوريا لجميع الشعب الثانوية.">
+  <title>BACC PRO | منصتك للتفوق</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="BACC PRO الصفحة الرئيسية">
+      <span class="brand-mark">B<span>+</span></span>
+      <span class="brand-name">BACC <b>PRO</b><small>منصتك للتفوق</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a class="active" href="#home">الرئيسية</a><a href="#library">المكتبة</a><a href="#practice">اختبر نفسك</a><a href="#tools">الأدوات</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" title="تبديل المظهر" aria-label="تبديل المظهر">☼</button>
+      <button class="primary-btn small" id="openAdmin">لوحة الإدارة</button>
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> منصة التعليم الثانوي الجزائري</div>
+        <h1>طريقك إلى <span>التفوق</span><br>يبدأ من هنا.</h1>
+        <p>دروس، ملخصات، اختبارات وأدوات دراسية منظمة حسب السنوات والشعب. كل ما تحتاجه في مكان واحد.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#library">اكتشف المكتبة <span>←</span></a>
+          <a class="secondary-btn" href="#practice">ابدأ اختباراً تجريبياً</a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><i>📘</i><i>✏️</i><i>🎓</i></div><span>تعلم بخطوات واضحة ومنظمة</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card main-stat">
+          <div class="stat-icon">🎯</div><div class="muted">هدفك القادم</div><strong>معدل أفضل</strong><div class="progress"><span style="width:72%"></span></div><small>خطوة صغيرة كل يوم تصنع الفرق</small>
+        </div>
+        <div class="floating-card float-top"><span>📚</span><div><b>مكتبة منظمة</b><small>حسب السنة والشعبة</small></div></div>
+        <div class="floating-card float-bottom"><span>⚡</span><div><b>تدرب بذكاء</b><small>اختبر معلوماتك فوراً</small></div></div>
+        <div class="hero-spark">✦</div>
+      </div>
+    </section>
+
+    <section class="stats-strip section">
+      <div><b>03</b><span>سنوات ثانوية</span></div><div><b>10+</b><span>شعب دراسية</span></div><div><b>∞</b><span>فرص للتعلم</span></div><div><b>24/7</b><span>مراجعة في أي وقت</span></div>
+    </section>
+
+    <section class="section" id="library">
+      <div class="section-heading">
+        <div><div class="eyebrow">مكتبة المعرفة</div><h2>اختر مسارك الدراسي</h2><p>ابدأ بتحديد السنة والشعبة للوصول إلى المحتوى المناسب.</p></div>
+        <span class="section-chip">المحتوى قابل للتحديث</span>
+      </div>
+      <div class="filters panel">
+        <label>السنة الدراسية<select id="yearFilter"><option value="all">كل السنوات</option><option value="1AS">الأولى ثانوي</option><option value="2AS">الثانية ثانوي</option><option value="3AS">الثالثة ثانوي</option></select></label>
+        <label>الشعبة<select id="branchFilter"><option value="all">كل الشعب</option></select></label>
+        <label class="search-field">ابحث عن درس أو مادة<input id="searchInput" type="search" placeholder="مثلاً: الدوال، الوراثة، التاريخ..."></label>
+      </div>
+      <div class="branch-grid" id="branchGrid"></div>
+      <div class="library-heading"><h3>الدروس والملخصات</h3><span id="resultCount" class="muted">0 مورد</span></div>
+      <div class="resource-grid" id="resourceGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><span>🔎</span><b>لم نعثر على نتائج</b><p>جرّب تغيير السنة أو الشعبة أو كلمة البحث.</p></div>
+    </section>
+
+    <section class="section feature-section" id="practice">
+      <div class="section-heading"><div><div class="eyebrow">تعلّم بالتطبيق</div><h2>اختبر نفسك وتقدم بثقة</h2><p>تدرب على أسئلة قصيرة واحصل على تصحيح فوري.</p></div></div>
+      <div class="practice-layout">
+        <div class="practice-card">
+          <div class="practice-top"><span class="pill">اختبار سريع</span><span class="muted">3 أسئلة تجريبية</span></div>
+          <h3>هل أنت مستعد للتحدي؟</h3><p>أسئلة عامة للتدريب، ويمكنك إضافة اختبارات المنهاج من لوحة الإدارة.</p>
+          <button class="primary-btn" id="startQuiz">ابدأ الاختبار <span>←</span></button>
+          <div class="practice-decoration">?</div>
+        </div>
+        <div class="feature-mini"><span class="mini-icon purple">🧠</span><h3>تثبيت المعلومات</h3><p>الاختبار يساعدك على معرفة ما أتقنته وما يحتاج إلى مراجعة.</p></div>
+        <div class="feature-mini"><span class="mini-icon cyan">📈</span><h3>تابع تقدمك</h3><p>احتفظ بالمفضلة وسجل نتائج الاختبارات على جهازك.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">أدوات التلميذ</div><h2>أدوات تساعدك في الدراسة</h2><p>وظائف عملية وسريعة دون الحاجة إلى تطبيقات إضافية.</p></div></div>
+      <div class="tools-grid">
+        <article class="tool-card">
+          <div class="tool-icon blue">🧮</div><h3>حاسبة المعدل</h3><p>احسب معدل مجموعة من العلامات والمعاملات.</p>
+          <div class="calc-fields"><input id="grade1" type="number" min="0" max="20" step=".25" placeholder="العلامة الأولى"><input id="coef1" type="number" min="1" max="20" value="1" placeholder="المعامل"><input id="grade2" type="number" min="0" max="20" step=".25" placeholder="العلامة الثانية"><input id="coef2" type="number" min="1" max="20" value="1" placeholder="المعامل"></div>
+          <button class="secondary-btn full" id="calcBtn">احسب المعدل</button><div class="calc-result" id="calcResult">—</div><small class="muted">حاسبة مبسطة؛ أدخل علامتين على الأقل.</small>
+        </article>
+        <article class="tool-card">
+          <div class="tool-icon orange">⏱️</div><h3>مؤقت المراجعة</h3><p>نظّم وقتك بجلسات تركيز واستراحة.</p>
+          <div class="timer-display" id="timerDisplay">25:00</div>
+          <div class="timer-actions"><button class="primary-btn" id="timerStart">ابدأ</button><button class="secondary-btn" id="timerReset">إعادة</button></div><small class="muted">جلسة تركيز مدتها 25 دقيقة.</small>
+        </article>
+        <article class="tool-card">
+          <div class="tool-icon green">⭐</div><h3>دروسي المفضلة</h3><p>الموارد التي تحفظها تظهر هنا لتعود إليها بسرعة.</p>
+          <div class="favorite-summary"><strong id="favoriteCount">0</strong><span>مورد محفوظ</span></div><button class="secondary-btn full" id="showFavorites">عرض المفضلة</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section callout">
+      <div><div class="eyebrow">خطوتك التالية</div><h2>النجاح لا يأتي صدفة، بل بالتنظيم والاستمرار.</h2><p>اختر درساً اليوم، راجعه، ثم اختبر فهمك.</p></div>
+      <a href="#library" class="primary-btn">ابدأ المراجعة الآن ←</a>
+      <div class="callout-glow"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">B<span>+</span></span><span class="brand-name">BACC <b>PRO</b><small>منصتك للتفوق</small></span></a><p>منصة تعليمية مستقلة لمرافقة تلاميذ التعليم الثانوي الجزائري.</p><div class="footer-bottom"><span>© <span id="yearNow"></span> BACC PRO</span><span>المحتوى التعليمي يُراجع ويُحدّث باستمرار.</span></div></footer>
+
+  <div class="modal hidden" id="resourceModal" role="dialog" aria-modal="true"><div class="modal-card"><button class="close-modal" data-close="resourceModal">×</button><div id="resourceDetails"></div></div></div>
+  <div class="modal hidden" id="quizModal" role="dialog" aria-modal="true"><div class="modal-card quiz-modal"><button class="close-modal" data-close="quizModal">×</button><div id="quizContent"></div></div></div>
+  <div class="modal hidden" id="adminModal" role="dialog" aria-modal="true"><div class="modal-card admin-modal"><button class="close-modal" data-close="adminModal">×</button><div class="eyebrow">إدارة المحتوى</div><h2>أضف مورداً تعليمياً</h2><p class="muted">هذه لوحة إدارة محلية للتجربة؛ الإضافات تُحفظ في هذا المتصفح فقط.</p>
+    <form id="resourceForm" class="admin-form">
+      <label>عنوان الدرس<input name="title" required maxlength="90" placeholder="مثلاً: مفهوم الدالة"></label>
+      <div class="form-row"><label>السنة<select name="year" required><option value="1AS">الأولى ثانوي</option><option value="2AS">الثانية ثانوي</option><option value="3AS">الثالثة ثانوي</option></select></label><label>الشعبة<select name="branch" id="adminBranch" required></select></label></div>
+      <div class="form-row"><label>المادة<input name="subject" required placeholder="الرياضيات"></label><label>نوع المورد<select name="type"><option>درس</option><option>ملخص</option><option>تمرين محلول</option><option>موضوع اختبار</option></select></label></div>
+      <label>وصف مختصر<textarea name="description" rows="3" required placeholder="اكتب وصفاً مفيداً للمحتوى..."></textarea></label>
+      <label>رابط الملف أو الصفحة (اختياري)<input name="url" type="url" placeholder="https://..."></label>
+      <button class="primary-btn full" type="submit">حفظ المورد</button>
+    </form>
+    <div class="admin-note">للنشر الفعلي وإدارة المحتوى من عدة أجهزة، اربط الموقع لاحقاً بقاعدة بيانات وخادم آمن. لا تضع كلمات مرور أو بيانات حساسة في هذا الإصدار.</div>
+  </div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
